@@ -80,7 +80,7 @@
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=vanshdangi&theme=github-compact&hide_border=true&area=true" />
+  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vanshdangi&theme=github-compact&hide_border=true&area=true" />
 </p>
 
 ---
