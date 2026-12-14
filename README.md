@@ -43,32 +43,36 @@
 
 ## Featured Projects
 
-<table align="center">
+
+
+<table align="center" width="100%">
   <tr>
     <td width="50%">
-      <a href="https://github.com/vanshdangi/cpp-resnet-from-scratch">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=vanshdangi&repo=cpp-resnet-from-scratch&theme=github_dark&hide_border=true" width="100%" />
+      <a href="https://github.com/vanshdangi/atlas-ai">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=vanshdangi&repo=atlas-ai&theme=github_dark&hide_border=true&description_lines_count=3" width="100%" />
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/vanshdangi/atlas-ai">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=vanshdangi&repo=atlas-ai&theme=github_dark&hide_border=true" width="100%" />
+      <a href="https://github.com/vanshdangi/control-systems-cpp">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=vanshdangi&repo=control-systems-cpp&theme=github_dark&hide_border=true&description_lines_count=3" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/vanshdangi/control-systems-cpp">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=vanshdangi&repo=control-systems-cpp&theme=github_dark&hide_border=true" width="100%" />
+      <a href="https://github.com/vanshdangi/ray-tracing-engine-cpp">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=vanshdangi&repo=ray-tracing-engine-cpp&theme=github_dark&hide_border=true&description_lines_count=3&v=2" width="100%" />
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/vanshdangi/ray-tracing-engine-cpp">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=vanshdangi&repo=ray-tracing-engine-cpp&theme=github_dark&hide_border=true" width="100%" />
+      <a href="https://github.com/vanshdangi/cpp-resnet-from-scratch">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=vanshdangi&repo=cpp-resnet-from-scratch&theme=github_dark&hide_border=true&description_lines_count=3&v=2" width="100%" />
       </a>
     </td>
   </tr>
 </table>
+
+
 
 ---
 
